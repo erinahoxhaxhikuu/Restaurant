@@ -1,7 +1,10 @@
 body {
-    overflow-x: hidden !important;
-    margin: 0;
-    padding: 0;
+    background: rgba(0, 0, 0, 0.55) url(../image/caffe.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-blend-mode: darken;
 }
 
 ul {
@@ -25,11 +28,8 @@ p {
 }
 
 .head {
-    background: rgba(0, 0, 0, 0.5) url(../image/caffe.jpg);
-    background-repeat: no-repeat;
-    background-size: cover;
-    height: 100vh;
-    background-blend-mode: darken;
+    height: auto;
+    min-height: 100vh;
 }
 
 header nav {
@@ -89,19 +89,24 @@ select {
     box-sizing: border-box;
 }
 
+.map {
+    width: 102%;
+}
+
 .map img {
     width: 100%;
     height: auto;
     object-fit: cover;
     display: block;
-    margin-top: 100px !important;
+    margin: 100px -10px!important;
 }
 
 .footer {
     background-color: black;
     padding: 10px;
-    margin-top: 50px;
+    margin: 50px -10px;
     margin-bottom: 20px;
+    width: 100%;
 }
 
 .footer ul li {
@@ -213,6 +218,33 @@ select {
     font-family: Arial, sans-serif;
 }
 
+.password-wrapper {
+    position: relative;
+    width: 60%;
+    margin: 0 auto;
+}
+
+/* Mbivendos gjeresine e input-it brenda wrapper-it qe te mbushe 100% te tij */
+.reg .row .col .password-wrapper input {
+    width: 100%;
+    padding-right: 42px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+    cursor: pointer;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.toggle-password:hover {
+    color: chocolate;
+}
+
 /* Remeber */
 .remember {
     display: flex;
@@ -267,45 +299,119 @@ select {
     font-size: 15px;
 }
 
-/* Responsive Design */
+/* Desktop i madh (1200px e lart) - mban balancimin e formës */
+@media screen and (min-width: 1200px) {
+    .reg {
+        width: 34%;
+        min-width: 400px;
+        margin: -20px auto 0 auto;
+    }
+}
 
+/* Tablet (769px deri 1199px) */
+@media screen and (min-width: 769px) and (max-width: 1199px) {
+    header nav {
+        margin-left: 0;
+        padding: 0 15px;
+    }
+
+    header nav ul li {
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+
+    .reg {
+        width: 65%;
+        margin: 20px auto;
+        height: auto;
+        min-height: 540px;
+        padding-bottom: 25px;
+        box-sizing: border-box;
+    }
+
+    .reg .row .col input,
+    .password-wrapper,
+    .remember {
+        width: 70%;
+    }
+
+    .reg .row .col .password-wrapper input {
+        width: 100%;
+    }
+
+    .reg .row p {
+        margin-left: 15%;
+    }
+
+    .reserved {
+        width: 70%;
+    }
+}
+
+/* Telefon (deri në 768px) */
 @media screen and (max-width: 768px) {
+    .head {
+        height: auto;
+        min-height: 100vh;
+        padding-bottom: 20px;
+    }
 
     header nav {
         flex-direction: column;
+        margin-left: 0;
+        align-items: center;
     }
 
     header nav ul {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 10px;
+        gap: 8px;
     }
 
     header nav ul li {
-        margin: 5px;
+        margin: 4px 8px;
     }
 
     .reg {
-        width: 90%;
-        margin: 35px auto;
-        padding: 20px 10px;
+        width: 92%;
+        margin: 25px auto;
+        height: auto;
+        min-height: 520px;
+        padding: 20px 12px 28px 12px;
         box-sizing: border-box;
     }
 
-    .reg .row .col input {
-        width: 80%;
+    .reg .row .col input,
+    .password-wrapper,
+    .remember {
+        width: 85%;
+    }
+
+    .reg .row .col .password-wrapper input {
+        width: 100%;
     }
 
     .reg .row p {
-        margin-left: 10%;
+        margin-left: 7.5%;
+    }
+
+    .reserved {
+        width: 85%;
+    }
+
+    .map img {
+        margin-top: 40px !important;
     }
 
     .footer .row {
         flex-direction: column;
         text-align: center;
+        align-items: center;
     }
 
     .footer .row .col {
         flex-basis: 100%;
+        margin-right: 0;
+        margin-bottom: 15px;
     }
 }
