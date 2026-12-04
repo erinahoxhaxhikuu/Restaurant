@@ -71,13 +71,14 @@
         <main class="reg">
 
             <section class="texti">
-                <h1 class="titulli">Create account</h1>
-                <p class="pershkrimi">Create an account so you can taste our food</p>
+                <h1 class="titulli">Welcome Back</h1>
+                <p class="pershkrimi">Create an account</p>
             </section>
 
             <form onsubmit="alert('Your account was created successfully!'); return false;">
 
                 <div class="row">
+                    <p>Email</p>
                     <div class="col">
                         <input type="email" id="email" name="email" placeholder="Email" autocomplete="email" required />
                     </div>
@@ -85,16 +86,25 @@
 
                 <div class="row">
                     <div class="col">
+                        <p>Password</p>
                         <input type="password" id="password" name="password" placeholder="Password"
                             autocomplete="new-password" required />
                     </div>
                 </div>
 
+
+
                 <div class="row">
                     <div class="col">
+                        <p>Confirm password</p>
                         <input type="password" id="confirmPassword" name="confirmPassword"
                             placeholder="Confirm Password" autocomplete="new-password" required />
                     </div>
+                </div>
+
+                <div class="remember">
+                    <input type="checkbox" id="remember" name="remember">
+                    <label for="remember">Remember me</label>
                 </div>
 
                 <button type="submit" class="reserved">
@@ -103,7 +113,7 @@
 
                 <br><br>
 
-                <a class="linku" href="/html/login.html">Already have an account</a>
+                <a class="epara">Already have an account? <a class="linku" href="/html/login.html">Log in</span></a>
 
             </form>
 

@@ -51,6 +51,7 @@ p {
 .head header {
     display: flex;
     justify-content: space-around;
+    margin-left: -60px;
 }
 
 header ul {
@@ -389,34 +390,33 @@ hr {
     text-align: center;
 }
 
-.seven-part h1 {
-    font-size: 38px;
-    color: #3b2920;
-    margin-bottom: 40px;
-}
-
 .seven-part .box {
-    height: 260px;
+    height: 280px;
     width: 380px;
     margin: 0 auto;
     margin-right: 220px;
     padding: 45px 50px;
-    background-color: #ffffff;
+    background-color: #e8e2e240;
     border-radius: 20px;
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
     border: 1px solid #eee5dc;
     transition: 0.3s ease;
     top: 10px;
-    border: darkgray solid 1px;
+    border: #55402987 solid 1px;
 }
 
 .seven-part h1 {
-    color: rgba(240, 255, 255, 0.542);
-    margin-top: 30px;
-    padding-top: 120px;
-    margin-left: 20px;
-    text-shadow: 4px 4px rgb(26, 15, 1);
-    text-align: center;
+    color: azure;
+    margin-top: 20px !important;
+    padding-top: 100px;
+    margin-right: 985px !important;
+    text-shadow: 2px 4px #772801;
+    font-size: 42px;
+}
+
+.seven-part h1:hover {
+    text-shadow: 2px 4px #000000;
+    transition: 0.5s;
 }
 
 .seven-part .box:hover {
@@ -432,7 +432,7 @@ hr {
 }
 
 .seven-part .box p {
-    color: #444;
+    color: #1f1f1f;
     text-align: center;
     margin: 20px;
 }
@@ -447,6 +447,7 @@ hr {
     background-color: rgb(142 140 142);
     text-decoration: none;
     border-radius: 5px;
+    border: 1px solid #44444480;
 }
 
 .fifth-part article {
@@ -577,13 +578,6 @@ hr {
     margin-bottom: 20px;
 }
 
-.seven-part h1 {
-    color: azure;
-    margin-top: 20px !important;
-    padding-top: 100px;
-    margin-right: 800px;
-}
-
 .seven-part .box .reserved:hover {
     color: darkred !important;
     font-size: 31px;
@@ -650,7 +644,7 @@ p {
 
 .box h4 {
     color: rgb(206, 89, 5);
-    margin-top: -40px;
+    margin-top: -20px;
 }
 
 .time .row {
@@ -742,7 +736,7 @@ a.reserved.extraOne:hover {
 
 .final-part {
     text-align: center;
-    margin-bottom: -150px;
+    margin-bottom: -220px;
 }
 
 .footer p:hover {
