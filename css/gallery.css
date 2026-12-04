@@ -4,7 +4,7 @@
   box-sizing: border-box;
 }
 body {
-  background-color: rgba(57, 57, 57, 0.299);
+  background-color: #f5f1eb;
 }
 
 .gallery {
@@ -34,11 +34,11 @@ body {
   width: 300px;
   height: 220px;
   border-radius: 10px;
-  border: 2px solid whitesmoke;
+  border: 2px solid #3e322a;
   object-fit: cover;
 }
 .images img:hover {
-  border-color: #76685c;
+  border: 2px solid chocolate;
 }
 .images img:active {
   transform: scale(1.2);
