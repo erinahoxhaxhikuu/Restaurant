@@ -4,82 +4,7 @@
   box-sizing: border-box;
 }
 body {
-  background-color: rgb(15, 15, 15);
-}
-header {
-  display: flex;
-  justify-content: space-around;
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  background: transparent;
-  z-index: 100;
-  padding-top: 25px;
-  border-bottom: 2px solid chocolate;
-  padding-bottom: 15px;
-}
-
-header ul {
-  display: flex;
-  justify-content: space-around;
-}
-
-header ul li {
-  list-style-type: none;
-  margin-left: 15px;
-  margin-right: 15px;
-}
-
-header ul li a {
-  text-decoration: none;
-  color: whitesmoke;
-}
-
-a h2:hover {
-  color: chocolate;
-  transition-duration: 1s;
-}
-
-a h1:hover {
-  color: chocolate;
-  transition-duration: 1s;
-}
-
-ul li .dropDown {
-  display: none;
-}
-
-ul li:hover .dropDown {
-  display: block;
-  transition: cubic-bezier(0.445, 0.05, 0.55, 0.95);
-  opacity: 1;
-  padding: 0;
-  margin: 0;
-  position: absolute;
-  text-align: center;
-  color: whitesmoke;
-  border: 1px solid black;
-  padding: 15px;
-  z-index: 200;
-}
-
-.dropDown .row {
-  width: 600px !important;
-  height: 400px;
-  background: linear-gradient(#a18262, black);
-  display: flex;
-  padding: 10px;
-}
-
-.dropDown .row .col {
-  flex-basis: 50%;
-}
-
-.dropDown .row .col img {
-  width: 100%;
-  height: 400px;
-  object-fit: cover;
+  background-color: rgba(57, 57, 57, 0.299);
 }
 
 .gallery {
@@ -89,14 +14,14 @@ ul li:hover .dropDown {
   font-family: "Roboto Condensed";
   font-size: 32px;
   text-align: center;
-  color: whitesmoke;
+  color: #3e322a;
   margin-bottom: 15px;
 }
 .gallery p {
   font-family: "Roboto Condensed";
   font-size: 18px;
   text-align: center;
-  color: whitesmoke;
+  color: #66584d;
   margin-bottom: 25px;
 }
 .images {
@@ -109,11 +34,11 @@ ul li:hover .dropDown {
   width: 300px;
   height: 220px;
   border-radius: 10px;
-  border: 2px solid chocolate;
+  border: 2px solid whitesmoke;
   object-fit: cover;
 }
 .images img:hover {
-  border-color: whitesmoke;
+  border-color: #76685c;
 }
 .images img:active {
   transform: scale(1.2);
