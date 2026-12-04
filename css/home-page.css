@@ -920,7 +920,7 @@ a.reserved.extraOne:hover {
     right: 20px;
 }
 
-/* 1. Desktop te gjer (1051px e lart) */
+/* 1. Desktop (1051px e lart) */
 @media only screen and (min-width: 1051px) {
     .fourth-part .row {
         display: grid;
@@ -940,12 +940,23 @@ a.reserved.extraOne:hover {
     .fourth-part .row .col p {
         width: 100%;
     }
+
+    .eight-part .container {
+        max-width: 1050px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 25px;
+    }
 }
 
-/* 2. Per Tableta (deri ne 1050px - perfshire iPad Pro) */
-@media only screen and (max-width: 1050px) {
+/* 2. Tablet (735px deri ne 1050px) */
+@media only screen and (min-width: 735px) and (max-width: 1050px) {
     .head header {
         flex-wrap: wrap;
+        margin-left: 0;
+        padding: 0 15px;
         gap: 10px;
     }
 
@@ -962,6 +973,24 @@ a.reserved.extraOne:hover {
         margin-left: 0;
         width: 100%;
         max-width: 280px;
+    }
+
+    .second-part {
+        height: 70vh;
+    }
+
+    .second-part .container {
+        left: 10%;
+        width: 340px;
+        font-size: 24px;
+    }
+
+    .arrow.left {
+        left: 15px;
+    }
+
+    .arrow.right {
+        right: 15px;
     }
 
     .fourth-part .extraText,
@@ -1008,13 +1037,30 @@ a.reserved.extraOne:hover {
         width: 85%;
     }
 
+    .seven-part {
+        height: auto;
+        min-height: 80vh;
+        padding-bottom: 60px;
+    }
+
     .seven-part h1 {
-        margin-right: 0;
+        margin-right: 0 !important;
+        padding-top: 50px;
     }
 
     .seven-part .box {
-        margin: 0 auto;
+        margin: 20px auto 0;
         left: 0;
+        top: 0;
+    }
+
+    .eight-part .container {
+        width: 90%;
+        gap: 15px;
+    }
+
+    .eight-part .row1 p {
+        font-size: 19px;
     }
 
     .final-part {
@@ -1030,6 +1076,11 @@ a.reserved.extraOne:hover {
         max-width: 100%;
         height: auto;
     }
+
+    .map img {
+        width: 100%;
+        margin-top: 30px;
+    }
 }
 
 /* 3. Telefon (deri ne 734px) */
@@ -1041,6 +1092,7 @@ a.reserved.extraOne:hover {
 
     .head header {
         display: block;
+        margin-left: 0;
     }
 
     header ul {
@@ -1048,20 +1100,24 @@ a.reserved.extraOne:hover {
         text-align: center;
     }
 
-    .dropDown {
-        display: none;
-    }
-
+    .dropDown,
     .dropDown .row {
         display: none;
     }
 
     .head {
         width: auto;
+        height: auto;
+        min-height: 90vh;
+        padding-bottom: 30px;
     }
 
     .text {
-        top: 71%;
+        position: static;
+        transform: none;
+        margin: 40px auto 0;
+        width: 90%;
+        max-width: 340px;
     }
 
     .head h2,
@@ -1070,28 +1126,47 @@ a.reserved.extraOne:hover {
     }
 
     .head ul {
-        padding-top: 20px;
-    }
-
-    .location .row {
-        display: flex;
-        flex-direction: column;
+        padding-top: 15px;
     }
 
     .location {
-        top: 33%;
-    }
-
-    .location .row:first-child {
-        color: chocolate;
-    }
-
-    .location .row h3 {
-        color: whitesmoke;
+        display: none;
     }
 
     .main-part {
         display: none;
+    }
+
+    .second-part {
+        height: 45vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .second-part .container {
+        position: static;
+        width: 75%;
+        max-width: 260px;
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .arrow {
+        font-size: 20px;
+        padding: 8px 12px;
+    }
+
+    .arrow.left {
+        left: 8px;
+    }
+
+    .arrow.right {
+        right: 8px;
+    }
+
+    .third-part .txt h2 {
+        color: chocolate;
     }
 
     .third-part .row {
@@ -1122,12 +1197,9 @@ a.reserved.extraOne:hover {
         gap: 5px;
     }
 
-    .fourth-part .row {
-        display: block;
-        justify-content: center;
-        text-align: center;
-        margin-left: 0;
-        margin-right: 0;
+    .money {
+        position: static;
+        font-size: 22px;
     }
 
     .fourth-part .extraText {
@@ -1136,94 +1208,42 @@ a.reserved.extraOne:hover {
         text-align: center;
     }
 
-    .seven-part {
-        height: 80vh;
-    }
-
-    .seven-part h1 {
-        color: azure;
-        padding-top: 46px;
-        margin-bottom: -30px;
+    .fourth-part .row {
+        display: block;
+        text-align: center;
+        margin-left: 0;
         margin-right: 0;
+        padding: 0 15px;
     }
 
-    .nine-part p {
-        width: 90%;
+    .fourth-part .row .col img {
+        width: 100%;
+        max-width: 320px;
+        height: auto;
     }
 
-    .location {
-        display: none;
+    .fourth-part .row .col p {
+        width: 100%;
     }
 
-    .six-part .row .col p .name {
-        position: unset;
-        font-size: 21px;
-        white-space: nowrap;
+    .fifth-part article {
+        height: auto;
+        padding: 20px 0 40px;
+        margin: 0;
     }
 
-    .six-part .row {
-        display: block;
-        width: auto;
+    .fifth-part article h2 {
+        padding-top: 25px;
     }
 
-    .box {
-        width: auto;
-        text-align: left;
-        position: relative;
-        top: 15%;
-        left: 0%;
-    }
-
-    .six-part .row .col {
-        width: auto;
-        margin-bottom: 60px;
-    }
-
-    .nine-part .row {
-        display: block;
-    }
-
-    .nine-part .row .col .nine-input {
-        margin-bottom: 20px;
-    }
-
-    .final-part {
-        margin-bottom: 20px;
-    }
-
-    .final-part .row {
-        display: block;
-        justify-content: center;
-        width: auto;
-        margin: 0 auto;
-    }
-
-    .second-part {
-        background-image: url(../image/4.jpg);
-        background-repeat: no-repeat;
-        background-size: cover;
-        height: 45vh;
-    }
-
-    .box h3,
-    p {
-        color: whitesmoke;
-        margin-top: 10px;
-        margin-bottom: 10px;
-        font-size: 23px;
-    }
-
-    .colorParagraph {
-        color: black;
-    }
-
-    .third-part .txt h2 {
-        color: chocolate;
+    .fifth-part article .extraNewText p,
+    .extraNewText p.specialColor {
+        text-align: center;
+        width: 85%;
     }
 
     .fifth-part article .row {
         display: block;
-        justify-content: center;
         margin-top: 15px;
         text-align: center;
     }
@@ -1238,45 +1258,120 @@ a.reserved.extraOne:hover {
         max-width: 90%;
     }
 
-    .fifth-part article {
+    .six-part .row {
+        display: block;
+        width: 90%;
+        box-sizing: border-box;
+    }
+
+    .six-part .row .col {
+        width: auto;
+        margin-bottom: 35px;
+    }
+
+    .six-part .row .col p .name {
+        position: unset;
+        font-size: 21px;
+        white-space: nowrap;
+    }
+
+    .seven-part {
         height: auto;
-        padding: 20px 0 40px;
-        margin: 0;
+        min-height: 75vh;
+        padding-bottom: 50px;
     }
 
-    .fifth-part article h2 {
-        padding-top: 35px;
+    .seven-part h1 {
+        color: azure;
+        padding-top: 40px;
+        margin-bottom: 20px;
+        margin-right: 0 !important;
     }
 
-    .fifth-part article .extraNewText p,
-    .extraNewText p.specialColor {
+    .seven-part .box {
+        width: 90%;
+        max-width: 360px;
+        height: auto;
+        padding: 25px 20px;
+        margin: 0 auto;
+        left: 0;
+        top: 0;
+        box-sizing: border-box;
+    }
+
+    .seven-part .box .extraOne {
+        margin-left: 0;
+        top: 15px;
+        display: inline-block;
+    }
+
+    .eight-part .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
         text-align: center;
-        width: 80%;
+        width: 90%;
+        margin: 0 auto;
+        gap: 10px;
+    }
+
+    .eight-part .row1 p {
+        font-size: 18px;
+    }
+
+    .row2 {
+        margin-top: 10px;
+    }
+
+    .nine-part-container {
+        width: 100%;
+        max-width: 360px;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+
+    .nine-part p {
+        width: 100%;
+        margin: 0 auto 15px;
+    }
+
+    .nine-part .row {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nine-part .row .col .nine-input {
+        margin-bottom: 10px;
+        max-width: 100%;
+    }
+
+    .final-part {
+        margin-bottom: 20px;
+    }
+
+    .final-part .row {
+        display: block;
+        width: auto;
+        margin: 0 auto;
     }
 
     .final-part .row .col img {
         position: unset !important;
+        max-width: 92%;
+        height: auto;
     }
 
     .map img {
-        width: auto;
+        width: 100%;
+        max-width: 100%;
         height: auto;
         object-fit: cover;
-        margin-top: 46%;
+        margin-top: 25px;
     }
 
     .footer .row {
         display: block;
         text-align: center;
-        justify-content: space-around;
-    }
-
-    .eight-part .container {
-        display: block;
-    }
-
-    .money {
-        position: static;
-        font-size: 22px;
     }
 }
