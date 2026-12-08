@@ -4,7 +4,7 @@
   box-sizing: border-box;
 }
 body {
-  background-color: rgb(15, 15, 15);
+  background-color: rgb(167, 161, 161);
   font-family: "Roboto Condensed";
 }
 
@@ -39,7 +39,6 @@ body {
   gap: 40px;
   padding: 40px;
   color: whitesmoke;
-  background-color: #333;
 }
 .aboutStory .text {
   width: 50%;
@@ -57,24 +56,24 @@ body {
 .aboutStory img {
   width: 45%;
   border-radius: 10px;
-  border: 2px solid chocolate;
+  border: 2px solid #3e322a;
   margin-top: 20px;
 }
 .aboutStory .text .readMore {
   padding: 12px 25px;
-  background: chocolate;
+  background-color: whitesmoke;
   border: none;
   border-radius: 10px;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
   cursor: pointer;
   font-size: 16px;
-  color: whitesmoke;
+  color: 333;
   font-weight: 600;
   font-family: "Roboto Condensed";
 }
 .aboutStory .text .readMore:hover {
-  background-color: whitesmoke;
-  color: #333;
+  background-color: chocolate;
+  color: whitesmoke;
 }
 .quality {
   display: flex;
@@ -84,14 +83,15 @@ body {
   gap: 20px;
   color: whitesmoke;
   padding: 50px 30px;
+  background-color: rgb(120, 120, 120);
 }
 .quality i {
   font-size: 35px;
-  color: chocolate;
+  color: whitesmoke;
   margin-bottom: 20px;
 }
 .quality .first {
-  border: 2px solid chocolate;
+  border: 2px solid whitesmoke;
   border-radius: 10px;
   padding: 20px 20px;
   width: 30%;
@@ -104,7 +104,7 @@ body {
   font-size: 18px;
 }
 .quality .second {
-  border: 2px solid chocolate;
+  border: 2px solid whitesmoke;
   border-radius: 10px;
   padding: 20px 20px;
   width: 30%;
@@ -117,7 +117,7 @@ body {
   font-size: 18px;
 }
 .quality .third {
-  border: 2px solid chocolate;
+  border: 2px solid whitesmoke;
   border-radius: 10px;
   padding: 20px 20px;
   width: 30%;
@@ -136,12 +136,11 @@ body {
   gap: 40px;
   padding: 40px;
   color: whitesmoke;
-  background-color: #333;
 }
 .mission img {
   width: 45%;
   border-radius: 10px;
-  border: 2px solid chocolate;
+  border: 2px solid #3e322a;
   margin-top: 20px;
 }
 .mission .missionText {
