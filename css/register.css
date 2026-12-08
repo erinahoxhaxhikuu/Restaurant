@@ -1,4 +1,7 @@
 body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden !important;
     background: rgba(0, 0, 0, 0.55) url(../image/caffe.jpg);
     background-repeat: no-repeat;
     background-size: cover;
@@ -62,53 +65,59 @@ a h1:hover {
 
 /* Footer */
 
-.footer p:hover {
-    color: #fff;
-    transition: 1s;
+span {
+    color: chocolate;
+    margin-right: 15px;
+}
+
+footer,
+.footer {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 5px;
+    background-color: black;
+    box-sizing: border-box;
+    text-align: center;
 }
 
 .footer .row {
     display: flex;
     justify-content: space-around;
-    margin-top: 15px;
-}
-
-.footer .row .col {
-    margin-right: 10px;
-    flex-basis: 30%;
-}
-
-.footer .row .col input,
-select {
-    background-color: whitesmoke;
-    width: 356px;
-    height: 54px;
-    border: none;
-    margin-top: 10px;
-    padding: 0 12px;
+    align-items: flex-start;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    gap: 20px;
     box-sizing: border-box;
 }
 
-.footer {
-    background-color: black;
-    padding: 10px;
-    margin: 50px -10px;
-    margin-bottom: 20px;
-    width: 100%;
+.footer .row .col {
+    flex: 1 1 30%;
+    box-sizing: border-box;
 }
 
-.footer ul li {
-    list-style-type: none;
+.footer h3,
+.footer i {
+    color: chocolate;
 }
 
 .footer h3 {
-    color: chocolate;
     font-size: 23px;
 }
 
 .footer p {
     font-size: 21px;
     color: gray;
+}
+
+.footer p:hover {
+    color: #fff;
+    transition: 1s;
+}
+
+.footer ul li {
+    list-style-type: none;
 }
 
 /* Register Form */
