@@ -2,6 +2,7 @@ body {
   overflow-x: hidden !important;
   margin: 0;
   padding: 0;
+  background-color: rgb(231, 231, 231);
 }
 
 ul {
@@ -28,6 +29,7 @@ p {
   background: rgba(0, 0, 0, 0.5) url(../image/reservationbcg.jpg);
   background-repeat: no-repeat;
   background-size: cover;
+  background-position: center;
   height: 70vh;
   background-blend-mode: darken;
 }
@@ -35,7 +37,7 @@ p {
 header nav {
   display: flex;
   justify-content: space-around;
-  margin-left: -57px;
+  margin-left: -60px;
 }
 
 header nav ul {
@@ -60,9 +62,10 @@ a h1:hover {
   transition-duration: 1s;
 }
 
-.footer p:hover {
-  color: #fff;
-  transition: 1s;
+a h2:hover,
+a h1:hover {
+  color: chocolate;
+  transition-duration: 1s;
 }
 
 .text {
@@ -74,10 +77,16 @@ a h1:hover {
   color: whitesmoke;
 }
 
+main,
+.fifth-part {
+  margin: 0;
+  padding: 0;
+}
+
 .fifth-part article {
-  margin-bottom: 25px;
+  margin: 0;
   background-color: rgb(231, 231, 231);
-  min-height: 70vh;
+  min-height: auto;
   padding: 55px 25px;
 }
 
@@ -134,34 +143,61 @@ select {
   color: chocolate;
 }
 
-.footer {
-  background-color: black;
-  padding: 10px;
-  margin-top: 20px;
-  margin-bottom: 20px;
+/* Footer */
+
+span {
+  color: chocolate;
+  margin-right: 15px;
 }
 
-.footer ul li {
-  list-style-type: none;
+footer,
+.footer {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 5px;
+  background-color: black;
+  box-sizing: border-box;
+  text-align: center;
 }
 
 .footer .row {
   display: flex;
   justify-content: space-around;
+  align-items: flex-start;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  gap: 20px;
+  box-sizing: border-box;
 }
 
 .footer .row .col {
-  flex-basis: 30%;
+  flex: 1 1 30%;
+  box-sizing: border-box;
+}
+
+.footer h3,
+.footer i {
+  color: chocolate;
 }
 
 .footer h3 {
-  color: chocolate;
   font-size: 23px;
 }
 
 .footer p {
   font-size: 21px;
   color: gray;
+}
+
+.footer p:hover {
+  color: #fff;
+  transition: 1s;
+}
+
+.footer ul li {
+  list-style-type: none;
 }
 
 .extraNewText h2 {
@@ -186,9 +222,9 @@ select {
 
 @media only screen and (max-width: 1050px) {
   .fifth-part article {
-    margin-bottom: 25px;
+    margin: 0;
     background-color: rgb(231, 231, 231);
-    min-height: 40vh;
+    min-height: auto;
     padding: 55px 25px;
   }
 
@@ -201,7 +237,6 @@ select {
     font-size: 20px;
     margin: -20px auto 0 auto;
   }
-
 }
 
 @media only screen and (max-width: 734px) {
@@ -212,6 +247,7 @@ select {
 
   header nav {
     display: block;
+    padding: 10px 0;
   }
 
   header nav ul {
@@ -247,9 +283,9 @@ select {
   }
 
   .fifth-part article {
-    margin-bottom: 25px;
+    margin: 0;
     background-color: rgb(231, 231, 231);
-    min-height: 40vh;
+    min-height: auto;
     padding: 55px 25px;
   }
 
@@ -262,7 +298,7 @@ select {
   .fifth-part article h2 {
     padding-top: 30px;
   }
-  
+
   .fifth-part article .extraNewText p {
     margin: 0 auto;
     width: 80%;

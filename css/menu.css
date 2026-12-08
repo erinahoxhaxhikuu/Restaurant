@@ -28,6 +28,7 @@ p {
   background: rgba(0, 0, 0, 0.5) url(../image/bcg-menu.jpg);
   background-repeat: no-repeat;
   background-size: cover;
+  background-position: center;
   height: 70vh;
   background-blend-mode: darken;
 }
@@ -35,7 +36,7 @@ p {
 header nav {
   display: flex;
   justify-content: space-around;
-  margin-left: -50px;
+  margin-left: -60px;
 }
 
 header nav ul {
@@ -52,6 +53,12 @@ header nav ul li {
 header nav ul li a {
   text-decoration: none;
   color: whitesmoke;
+}
+
+a h2:hover,
+a h1:hover {
+  color: chocolate !important;
+  transition-duration: 1s;
 }
 
 a:hover {
@@ -145,11 +152,6 @@ a:hover {
   text-align: center;
 }
 
-.footer p:hover {
-  color: #fff;
-  transition: 1s;
-}
-
 .fourth-part .row {
   display: flex;
   justify-content: space-around !important;
@@ -174,11 +176,17 @@ span {
   margin-right: 15px;
 }
 
+main,
+.fifth-part {
+  margin: 0;
+  padding: 0;
+}
+
 .fifth-part article {
-  margin-bottom: 25px;
+  margin: 0;
   background-color: rgb(231, 231, 231);
-  min-height: 70vh;
-  padding: 25px;
+  min-height: auto;
+  padding: 55px 25px;
 }
 
 .fifth-part article .extraNewText {
@@ -234,35 +242,56 @@ select {
   color: chocolate;
 }
 
+/* Footer */
 
+footer,
 .footer {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 10px 20px;
   background-color: black;
-  padding: 10px;
-  margin-top: 20px;
-  margin-bottom: 20px;
-}
-
-.footer ul li {
-  list-style-type: none;
+  box-sizing: border-box;
+  text-align: center;
 }
 
 .footer .row {
   display: flex;
   justify-content: space-around;
+  align-items: flex-start;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  gap: 20px;
+  box-sizing: border-box;
 }
 
 .footer .row .col {
-  flex-basis: 30%;
+  flex: 1 1 30%;
+  box-sizing: border-box;
+}
+
+.footer h3,
+.footer i {
+  color: chocolate;
 }
 
 .footer h3 {
-  color: chocolate;
   font-size: 23px;
 }
 
 .footer p {
   font-size: 21px;
   color: gray;
+}
+
+.footer p:hover {
+  color: #fff;
+  transition: 1s;
+}
+
+.footer ul li {
+  list-style-type: none;
 }
 
 .extraNewText h2 {
@@ -393,6 +422,7 @@ select {
 @media only screen and (max-width: 734px) {
   header nav {
     display: block;
+    padding: 10px 0;
   }
 
   header nav ul {
@@ -455,7 +485,7 @@ select {
 
   .fifth-part article {
     height: auto;
-    padding: 25px 15px 40px;
+    padding: 35px 15px 45px;
     margin: 0;
   }
 
