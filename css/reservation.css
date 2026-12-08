@@ -134,13 +134,6 @@ select {
   color: chocolate;
 }
 
-.map img {
-  width: 100%;
-  height: auto;
-  object-fit: cover;
-  display: block;
-}
-
 .footer {
   background-color: black;
   padding: 10px;
@@ -269,15 +262,7 @@ select {
   .fifth-part article h2 {
     padding-top: 30px;
   }
-
-  .map {
-    width: 100%;
-  }
-
-  .map img {
-    width: 100%;
-  }
-
+  
   .fifth-part article .extraNewText p {
     margin: 0 auto;
     width: 80%;
