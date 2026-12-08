@@ -89,18 +89,6 @@ select {
     box-sizing: border-box;
 }
 
-.map {
-    width: 102%;
-}
-
-.map img {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-    display: block;
-    margin: 100px -10px!important;
-}
-
 .footer {
     background-color: black;
     padding: 10px;

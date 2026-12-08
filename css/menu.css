@@ -234,12 +234,6 @@ select {
   color: chocolate;
 }
 
-.map img {
-  width: 100%;
-  height: auto;
-  object-fit: cover;
-  display: block;
-}
 
 .footer {
   background-color: black;
