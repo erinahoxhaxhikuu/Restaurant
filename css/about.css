@@ -16,21 +16,35 @@ body {
   align-items: center;
   justify-content: center;
   color: whitesmoke;
-  background-image: url(../image/interior2.webp);
+  position: relative;
+  overflow: hidden;
+}
+.aboutTop::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  bottom: -10px;
+  right: -10px;
+  left: -10px;
+  background-image: url(../image/InteriorDesign.jpg);
   background-size: cover;
-  background-repeat: no-repeat;
   background-position: center;
+  filter: blur(3px) brightness(0.7);
+  z-index: 0;
 }
 .aboutTop h1 {
   font-family: "Roboto Condensed";
   font-size: 32px;
   margin-bottom: 15px;
   text-align: center;
+  position: relative;
+  z-index: 1;
 }
 .aboutTop p {
   font-size: 20px;
-  color: whitesmoke;
   text-align: center;
+  position: relative;
+  z-index: 1;
 }
 .aboutStory {
   display: flex;
@@ -39,6 +53,7 @@ body {
   gap: 40px;
   padding: 40px;
   color: whitesmoke;
+  background-color: #777171;
 }
 .aboutStory .text {
   width: 50%;
@@ -49,7 +64,7 @@ body {
 }
 .aboutStory .text p {
   font-size: 18px;
-  line-height: 1.5;
+  line-height: 1.7;
   margin-bottom: 18px;
   text-align: justify;
 }
@@ -83,7 +98,7 @@ body {
   gap: 20px;
   color: whitesmoke;
   padding: 50px 30px;
-  background-color: rgb(120, 120, 120);
+  background-color: #8d8989;
 }
 .quality i {
   font-size: 35px;
@@ -136,6 +151,7 @@ body {
   gap: 40px;
   padding: 40px;
   color: whitesmoke;
+  background-color: #777171;
 }
 .mission img {
   width: 45%;
