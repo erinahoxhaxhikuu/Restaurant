@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #f5f1eb;
+}
+
+.gallery {
+  padding: 170px 40px 40px;
+}
+.gallery h1 {
+  font-family: "Roboto Condensed";
+  font-size: 32px;
+  text-align: center;
+  color: #3e322a;
+  margin-bottom: 15px;
+}
+.gallery p {
+  font-family: "Roboto Condensed";
+  font-size: 18px;
+  text-align: center;
+  color: #66584d;
+  margin-bottom: 25px;
+}
+.images {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.images img {
+  width: 300px;
+  height: 220px;
+  border-radius: 10px;
+  border: 1px solid #3e322a;
+  object-fit: cover;
+}
+.images img:hover {
+  border: 2px solid chocolate;
+}
+.images img:active {
+  transform: scale(1.2);
+  cursor: pointer;
+}
