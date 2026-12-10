@@ -51,6 +51,7 @@ p {
 .head header {
     display: flex;
     justify-content: space-around;
+    margin-left: -60px;
 }
 
 header ul {
@@ -389,34 +390,33 @@ hr {
     text-align: center;
 }
 
-.seven-part h1 {
-    font-size: 38px;
-    color: #3b2920;
-    margin-bottom: 40px;
-}
-
 .seven-part .box {
-    height: 260px;
+    height: 280px;
     width: 380px;
     margin: 0 auto;
     margin-right: 220px;
     padding: 45px 50px;
-    background-color: #ffffff;
+    background-color: #e8e2e240;
     border-radius: 20px;
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
     border: 1px solid #eee5dc;
     transition: 0.3s ease;
     top: 10px;
-    border: darkgray solid 1px;
+    border: #55402987 solid 1px;
 }
 
 .seven-part h1 {
-    color: rgba(240, 255, 255, 0.542);
-    margin-top: 30px;
-    padding-top: 120px;
-    margin-left: 20px;
-    text-shadow: 4px 4px rgb(26, 15, 1);
-    text-align: center;
+    color: azure;
+    margin-top: 20px !important;
+    padding-top: 100px;
+    margin-right: 985px !important;
+    text-shadow: 2px 4px #772801;
+    font-size: 42px;
+}
+
+.seven-part h1:hover {
+    text-shadow: 2px 4px #000000;
+    transition: 0.5s;
 }
 
 .seven-part .box:hover {
@@ -432,7 +432,7 @@ hr {
 }
 
 .seven-part .box p {
-    color: #444;
+    color: #1f1f1f;
     text-align: center;
     margin: 20px;
 }
@@ -447,6 +447,7 @@ hr {
     background-color: rgb(142 140 142);
     text-decoration: none;
     border-radius: 5px;
+    border: 1px solid #44444480;
 }
 
 .fifth-part article {
@@ -577,13 +578,6 @@ hr {
     margin-bottom: 20px;
 }
 
-.seven-part h1 {
-    color: azure;
-    margin-top: 20px !important;
-    padding-top: 100px;
-    margin-right: 800px;
-}
-
 .seven-part .box .reserved:hover {
     color: darkred !important;
     font-size: 31px;
@@ -650,7 +644,7 @@ p {
 
 .box h4 {
     color: rgb(206, 89, 5);
-    margin-top: -40px;
+    margin-top: -20px;
 }
 
 .time .row {
@@ -680,6 +674,29 @@ p {
 
 .eight-part {
     margin-bottom: 20px;
+}
+
+.eight-part .container {
+    max-width: 1050px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.eight-part .row1 {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.eight-part .row1 p {
+    max-width: 520px;
+    margin: 0 auto;
+    text-align: center;
 }
 
 a:hover {
@@ -742,12 +759,7 @@ a.reserved.extraOne:hover {
 
 .final-part {
     text-align: center;
-    margin-bottom: -150px;
-}
-
-.footer p:hover {
-    color: #fff;
-    transition: 1s;
+    margin-bottom: -280px;
 }
 
 .final-part .row .col img {
@@ -819,40 +831,72 @@ a.reserved.extraOne:hover {
     margin: 0 auto;
 }
 
+.map {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    line-height: 0;
+}
+
 .map img {
     width: 100%;
     height: auto;
     object-fit: cover;
+    display: block;
+    margin: 0;
 }
 
+/* Footer */
+
+footer,
 .footer {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 10px 20px;
     background-color: black;
-    padding: 10px;
-    margin-top: 20px;
-    margin-bottom: 20px;
-}
-
-.footer ul li {
-    list-style-type: none;
+    box-sizing: border-box;
+    text-align: center;
 }
 
 .footer .row {
     display: flex;
     justify-content: space-around;
+    align-items: flex-start;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    gap: 20px;
+    box-sizing: border-box;
 }
 
 .footer .row .col {
-    flex-basis: 30%;
+    flex: 1 1 30%;
+    box-sizing: border-box;
+}
+
+.footer h3,
+.footer i {
+    color: chocolate;
 }
 
 .footer h3 {
-    color: chocolate;
     font-size: 23px;
 }
 
 .footer p {
     font-size: 21px;
     color: gray;
+    margin: 21px 0px;
+}
+
+.footer p:hover {
+    color: #fff;
+    transition: 1s;
+}
+
+.footer ul li {
+    list-style-type: none;
 }
 
 .main-part .row .special1 p {
@@ -863,7 +907,47 @@ a.reserved.extraOne:hover {
     color: rgb(74, 74, 74);
 }
 
-/* 1. Desktop te gjer (1051px e lart) */
+/* prev next */
+
+.second-part {
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.55);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    font-size: 26px;
+    padding: 10px 15px;
+    cursor: pointer;
+    z-index: 5;
+    border-radius: 6px;
+    transition: all 0.25s ease;
+}
+
+.arrow:hover {
+    background: chocolate;
+    color: #ffffff;
+    border-color: #ffffff;
+    transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+}
+
+.arrow.left {
+    left: 20px;
+}
+
+.arrow.right {
+    right: 20px;
+}
+
+/* 1. Desktop (1051px e lart) */
 @media only screen and (min-width: 1051px) {
     .fourth-part .row {
         display: grid;
@@ -883,12 +967,23 @@ a.reserved.extraOne:hover {
     .fourth-part .row .col p {
         width: 100%;
     }
+
+    .eight-part .container {
+        max-width: 1050px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 25px;
+    }
 }
 
-/* 2. Per Tableta (deri ne 1050px - perfshire iPad Pro) */
-@media only screen and (max-width: 1050px) {
+/* 2. Tablet (735px deri ne 1050px) */
+@media only screen and (min-width: 735px) and (max-width: 1050px) {
     .head header {
         flex-wrap: wrap;
+        margin-left: 0;
+        padding: 0 15px;
         gap: 10px;
     }
 
@@ -905,6 +1000,24 @@ a.reserved.extraOne:hover {
         margin-left: 0;
         width: 100%;
         max-width: 280px;
+    }
+
+    .second-part {
+        height: 70vh;
+    }
+
+    .second-part .container {
+        left: 10%;
+        width: 340px;
+        font-size: 24px;
+    }
+
+    .arrow.left {
+        left: 15px;
+    }
+
+    .arrow.right {
+        right: 15px;
     }
 
     .fourth-part .extraText,
@@ -951,13 +1064,30 @@ a.reserved.extraOne:hover {
         width: 85%;
     }
 
+    .seven-part {
+        height: auto;
+        min-height: 80vh;
+        padding-bottom: 60px;
+    }
+
     .seven-part h1 {
-        margin-right: 0;
+        margin-right: 0 !important;
+        padding-top: 50px;
     }
 
     .seven-part .box {
-        margin: 0 auto;
+        margin: 20px auto 0;
         left: 0;
+        top: 0;
+    }
+
+    .eight-part .container {
+        width: 90%;
+        gap: 15px;
+    }
+
+    .eight-part .row1 p {
+        font-size: 19px;
     }
 
     .final-part {
@@ -973,6 +1103,11 @@ a.reserved.extraOne:hover {
         max-width: 100%;
         height: auto;
     }
+
+    .map img {
+        width: 100%;
+        margin-top: 30px;
+    }
 }
 
 /* 3. Telefon (deri ne 734px) */
@@ -984,6 +1119,7 @@ a.reserved.extraOne:hover {
 
     .head header {
         display: block;
+        margin-left: 0;
     }
 
     header ul {
@@ -991,20 +1127,24 @@ a.reserved.extraOne:hover {
         text-align: center;
     }
 
-    .dropDown {
-        display: none;
-    }
-
+    .dropDown,
     .dropDown .row {
         display: none;
     }
 
     .head {
         width: auto;
+        height: auto;
+        min-height: 90vh;
+        padding-bottom: 30px;
     }
 
     .text {
-        top: 71%;
+        position: static;
+        transform: none;
+        margin: 40px auto 0;
+        width: 90%;
+        max-width: 340px;
     }
 
     .head h2,
@@ -1013,28 +1153,47 @@ a.reserved.extraOne:hover {
     }
 
     .head ul {
-        padding-top: 20px;
-    }
-
-    .location .row {
-        display: flex;
-        flex-direction: column;
+        padding-top: 15px;
     }
 
     .location {
-        top: 33%;
-    }
-
-    .location .row:first-child {
-        color: chocolate;
-    }
-
-    .location .row h3 {
-        color: whitesmoke;
+        display: none;
     }
 
     .main-part {
         display: none;
+    }
+
+    .second-part {
+        height: 45vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .second-part .container {
+        position: static;
+        width: 75%;
+        max-width: 260px;
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .arrow {
+        font-size: 20px;
+        padding: 8px 12px;
+    }
+
+    .arrow.left {
+        left: 8px;
+    }
+
+    .arrow.right {
+        right: 8px;
+    }
+
+    .third-part .txt h2 {
+        color: chocolate;
     }
 
     .third-part .row {
@@ -1065,12 +1224,9 @@ a.reserved.extraOne:hover {
         gap: 5px;
     }
 
-    .fourth-part .row {
-        display: block;
-        justify-content: center;
-        text-align: center;
-        margin-left: 0;
-        margin-right: 0;
+    .money {
+        position: static;
+        font-size: 22px;
     }
 
     .fourth-part .extraText {
@@ -1079,94 +1235,42 @@ a.reserved.extraOne:hover {
         text-align: center;
     }
 
-    .seven-part {
-        height: 80vh;
-    }
-
-    .seven-part h1 {
-        color: azure;
-        padding-top: 46px;
-        margin-bottom: -30px;
+    .fourth-part .row {
+        display: block;
+        text-align: center;
+        margin-left: 0;
         margin-right: 0;
+        padding: 0 15px;
     }
 
-    .nine-part p {
-        width: 90%;
+    .fourth-part .row .col img {
+        width: 100%;
+        max-width: 320px;
+        height: auto;
     }
 
-    .location {
-        display: none;
+    .fourth-part .row .col p {
+        width: 100%;
     }
 
-    .six-part .row .col p .name {
-        position: unset;
-        font-size: 21px;
-        white-space: nowrap;
+    .fifth-part article {
+        height: auto;
+        padding: 20px 0 40px;
+        margin: 0;
     }
 
-    .six-part .row {
-        display: block;
-        width: auto;
+    .fifth-part article h2 {
+        padding-top: 25px;
     }
 
-    .box {
-        width: auto;
-        text-align: left;
-        position: relative;
-        top: 15%;
-        left: 0%;
-    }
-
-    .six-part .row .col {
-        width: auto;
-        margin-bottom: 60px;
-    }
-
-    .nine-part .row {
-        display: block;
-    }
-
-    .nine-part .row .col .nine-input {
-        margin-bottom: 20px;
-    }
-
-    .final-part {
-        margin-bottom: 20px;
-    }
-
-    .final-part .row {
-        display: block;
-        justify-content: center;
-        width: auto;
-        margin: 0 auto;
-    }
-
-    .second-part {
-        background-image: url(../image/4.jpg);
-        background-repeat: no-repeat;
-        background-size: cover;
-        height: 45vh;
-    }
-
-    .box h3,
-    p {
-        color: whitesmoke;
-        margin-top: 10px;
-        margin-bottom: 10px;
-        font-size: 23px;
-    }
-
-    .colorParagraph {
-        color: black;
-    }
-
-    .third-part .txt h2 {
-        color: chocolate;
+    .fifth-part article .extraNewText p,
+    .extraNewText p.specialColor {
+        text-align: center;
+        width: 85%;
     }
 
     .fifth-part article .row {
         display: block;
-        justify-content: center;
         margin-top: 15px;
         text-align: center;
     }
@@ -1181,45 +1285,120 @@ a.reserved.extraOne:hover {
         max-width: 90%;
     }
 
-    .fifth-part article {
+    .six-part .row {
+        display: block;
+        width: 90%;
+        box-sizing: border-box;
+    }
+
+    .six-part .row .col {
+        width: auto;
+        margin-bottom: 35px;
+    }
+
+    .six-part .row .col p .name {
+        position: unset;
+        font-size: 21px;
+        white-space: nowrap;
+    }
+
+    .seven-part {
         height: auto;
-        padding: 20px 0 40px;
-        margin: 0;
+        min-height: 75vh;
+        padding-bottom: 50px;
     }
 
-    .fifth-part article h2 {
-        padding-top: 35px;
+    .seven-part h1 {
+        color: azure;
+        padding-top: 40px;
+        margin-bottom: 20px;
+        margin-right: 0 !important;
     }
 
-    .fifth-part article .extraNewText p,
-    .extraNewText p.specialColor {
+    .seven-part .box {
+        width: 90%;
+        max-width: 360px;
+        height: auto;
+        padding: 25px 20px;
+        margin: 0 auto;
+        left: 0;
+        top: 0;
+        box-sizing: border-box;
+    }
+
+    .seven-part .box .extraOne {
+        margin-left: 0;
+        top: 15px;
+        display: inline-block;
+    }
+
+    .eight-part .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
         text-align: center;
-        width: 80%;
+        width: 90%;
+        margin: 0 auto;
+        gap: 10px;
+    }
+
+    .eight-part .row1 p {
+        font-size: 18px;
+    }
+
+    .row2 {
+        margin-top: 10px;
+    }
+
+    .nine-part-container {
+        width: 100%;
+        max-width: 360px;
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+
+    .nine-part p {
+        width: 100%;
+        margin: 0 auto 15px;
+    }
+
+    .nine-part .row {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nine-part .row .col .nine-input {
+        margin-bottom: 10px;
+        max-width: 100%;
+    }
+
+    .final-part {
+        margin-bottom: 20px;
+    }
+
+    .final-part .row {
+        display: block;
+        width: auto;
+        margin: 0 auto;
     }
 
     .final-part .row .col img {
         position: unset !important;
+        max-width: 92%;
+        height: auto;
     }
 
     .map img {
-        width: auto;
+        width: 100%;
+        max-width: 100%;
         height: auto;
         object-fit: cover;
-        margin-top: 46%;
+        margin-top: 25px;
     }
 
     .footer .row {
         display: block;
         text-align: center;
-        justify-content: space-around;
-    }
-
-    .eight-part .container {
-        display: block;
-    }
-
-    .money {
-        position: static;
-        font-size: 22px;
     }
 }

@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(167, 161, 161);
+  font-family: "Roboto Condensed";
+}
+
+.aboutTop {
+  height: 400px;
+  padding: 120px 20px 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: whitesmoke;
+  position: relative;
+  overflow: hidden;
+}
+.aboutTop::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  bottom: -10px;
+  right: -10px;
+  left: -10px;
+  background-image: url(../image/InteriorDesign.jpg);
+  background-size: cover;
+  background-position: center;
+  filter: blur(3px) brightness(0.7);
+  z-index: 0;
+}
+.aboutTop h1 {
+  font-family: "Roboto Condensed";
+  font-size: 32px;
+  margin-bottom: 15px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+.aboutTop p {
+  font-size: 20px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+.aboutStory {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 40px;
+  padding: 40px;
+  color: whitesmoke;
+  background-color: #777171;
+}
+.aboutStory .text {
+  width: 50%;
+}
+.aboutStory .text h2 {
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+.aboutStory .text p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+  text-align: justify;
+}
+.aboutStory img {
+  width: 45%;
+  border-radius: 10px;
+  border: 2px solid #3e322a;
+  margin-top: 20px;
+}
+.aboutStory .text .readMore {
+  padding: 12px 25px;
+  background-color: whitesmoke;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  font-size: 16px;
+  color: 333;
+  font-weight: 600;
+  font-family: "Roboto Condensed";
+}
+.aboutStory .text .readMore:hover {
+  background-color: chocolate;
+  color: whitesmoke;
+}
+.quality {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  color: whitesmoke;
+  padding: 50px 30px;
+  background-color: #8d8989;
+}
+.quality i {
+  font-size: 35px;
+  color: whitesmoke;
+  margin-bottom: 20px;
+}
+.quality .first {
+  border: 2px solid whitesmoke;
+  border-radius: 10px;
+  padding: 20px 20px;
+  width: 30%;
+}
+.quality .first h2 {
+  margin-bottom: 18px;
+  font-size: 32px;
+}
+.quality .first p {
+  font-size: 18px;
+}
+.quality .second {
+  border: 2px solid whitesmoke;
+  border-radius: 10px;
+  padding: 20px 20px;
+  width: 30%;
+}
+.quality .second h2 {
+  margin-bottom: 18px;
+  font-size: 32px;
+}
+.quality .second p {
+  font-size: 18px;
+}
+.quality .third {
+  border: 2px solid whitesmoke;
+  border-radius: 10px;
+  padding: 20px 20px;
+  width: 30%;
+}
+.quality .third h2 {
+  margin-bottom: 18px;
+  font-size: 32px;
+}
+.quality .third p {
+  font-size: 18px;
+}
+.mission {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 40px;
+  padding: 40px;
+  color: whitesmoke;
+  background-color: #777171;
+}
+.mission img {
+  width: 45%;
+  border-radius: 10px;
+  border: 2px solid #3e322a;
+  margin-top: 20px;
+}
+.mission .missionText {
+  width: 50%;
+}
+.mission .missionText h2 {
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+.mission .missionText p {
+  font-size: 18px;
+  line-height: 1.5;
+  text-align: justify;
+}
