@@ -1,0 +1,414 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden !important;
+    background: rgba(0, 0, 0, 0.55) url(../image/caffe.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-blend-mode: darken;
+}
+
+ul {
+    padding: 0;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: RobotoCondensed-Bold;
+}
+
+a,
+p {
+    font-family: RobotoCondensed-Light;
+}
+
+.head {
+    height: auto;
+    min-height: 100vh;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-around;
+    margin-left: -60px;
+}
+
+header nav ul {
+    display: flex;
+    justify-content: space-around;
+}
+
+header nav ul li {
+    list-style-type: none;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+a h2:hover,
+a h1:hover {
+    color: chocolate;
+    transition-duration: 1s;
+}
+
+/* Footer */
+
+span {
+    color: chocolate;
+    margin-right: 15px;
+}
+
+footer,
+.footer {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 5px;
+    background-color: black;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.footer .row {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+.footer .row .col {
+    flex: 1 1 30%;
+    box-sizing: border-box;
+}
+
+.footer h3,
+.footer i {
+    color: chocolate;
+}
+
+.footer h3 {
+    font-size: 23px;
+}
+
+.footer p {
+    font-size: 21px;
+    color: gray;
+}
+
+.footer p:hover {
+    color: #fff;
+    transition: 1s;
+}
+
+.footer ul li {
+    list-style-type: none;
+}
+
+/* Register Form */
+
+.reg {
+    margin: -30px 550px;
+    width: 30%;
+    height: 540px;
+    background-color: #000000e6;
+    border: 2px solid chocolate;
+    border-radius: 20px;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Sign Up Button */
+
+.reserved {
+    border: 1px solid gray;
+    cursor: pointer;
+    width: 68%;
+    height: 40px;
+    border-radius: 20px;
+}
+
+.reserved:hover {
+    background: #d09f7d;
+    color: black;
+    transition: 0.5s ease;
+}
+
+.reserved h3 {
+    margin: auto;
+}
+
+.row {
+    margin: auto;
+}
+
+/* Input Fields */
+
+.reg .row .col input {
+    border-radius: 7px;
+    padding: 15px 15px;
+    background-color: #151515;
+    width: 60%;
+    border: 1px solid chocolate;
+    color: white;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.reg .row .col input::placeholder {
+    color: #999;
+    font-size: 13px;
+}
+
+.reg .row .col input:focus {
+    outline: none;
+    border-color: #e9a36e;
+}
+
+/* Form Title */
+
+.texti .titulli {
+    color: whitesmoke;
+    font-size: 30px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+/* Form Description */
+
+.texti .pershkrimi {
+    color: #c5c5c5;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-top: 0;
+    margin-bottom: 20px;
+    letter-spacing: 0.3px;
+}
+
+/* Email, Password and Confirm Password */
+
+.reg .row p {
+    color: #e5e5e5;
+    text-align: left;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    padding: 5px;
+    margin: 15px 0 8px 20%;
+    font-family: Arial, sans-serif;
+}
+
+.password-wrapper {
+    position: relative;
+    width: 60%;
+    margin: 0 auto;
+}
+
+/* Mbivendos gjeresine e input-it brenda wrapper-it qe te mbushe 100% te tij */
+.reg .row .col .password-wrapper input {
+    width: 100%;
+    padding-right: 42px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+    cursor: pointer;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.toggle-password:hover {
+    color: chocolate;
+}
+
+/* Remeber */
+.remember {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 60%;
+    margin: 15px auto;
+    gap: 8px;
+}
+
+.remember input {
+    width: 15px;
+    height: 15px;
+    accent-color: chocolate;
+    cursor: pointer;
+}
+
+.remember label {
+    color: #d5d5d5;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+}
+
+.remember label:hover {
+    color: chocolate;
+    transition: 0.3s ease;
+}
+
+/* Login Link */
+
+.linku {
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 15px;
+    color: rgb(150, 150, 150);
+    font-weight: bold;
+    transition: color 0.3s ease;
+    padding: 2px;
+}
+
+.linku:hover {
+    color: chocolate;
+}
+
+.row .col input .placeholder {
+    font-weight: bold;
+}
+
+.epara {
+    color: rgb(150, 150, 150);
+    font-size: 15px;
+}
+
+/* Desktop i madh (1200px e lart) - mban balancimin e formës */
+@media screen and (min-width: 1200px) {
+    .reg {
+        width: 34%;
+        min-width: 400px;
+        margin: -20px auto 0 auto;
+    }
+}
+
+/* Tablet (769px deri 1199px) */
+@media screen and (min-width: 769px) and (max-width: 1199px) {
+    header nav {
+        margin-left: 0;
+        padding: 0 15px;
+    }
+
+    header nav ul li {
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+
+    .reg {
+        width: 65%;
+        margin: 20px auto;
+        height: auto;
+        min-height: 540px;
+        padding-bottom: 25px;
+        box-sizing: border-box;
+    }
+
+    .reg .row .col input,
+    .password-wrapper,
+    .remember {
+        width: 70%;
+    }
+
+    .reg .row .col .password-wrapper input {
+        width: 100%;
+    }
+
+    .reg .row p {
+        margin-left: 15%;
+    }
+
+    .reserved {
+        width: 70%;
+    }
+}
+
+/* Telefon (deri në 768px) */
+@media screen and (max-width: 768px) {
+    .head {
+        height: auto;
+        min-height: 100vh;
+        padding-bottom: 20px;
+    }
+
+    header nav {
+        flex-direction: column;
+        margin-left: 0;
+        align-items: center;
+    }
+
+    header nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    header nav ul li {
+        margin: 4px 8px;
+    }
+
+    .reg {
+        width: 92%;
+        margin: 25px auto;
+        height: auto;
+        min-height: 520px;
+        padding: 20px 12px 28px 12px;
+        box-sizing: border-box;
+    }
+
+    .reg .row .col input,
+    .password-wrapper,
+    .remember {
+        width: 85%;
+    }
+
+    .reg .row .col .password-wrapper input {
+        width: 100%;
+    }
+
+    .reg .row p {
+        margin-left: 7.5%;
+    }
+
+    .reserved {
+        width: 85%;
+    }
+
+    .map img {
+        margin-top: 40px !important;
+    }
+
+    .footer .row {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .footer .row .col {
+        flex-basis: 100%;
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+}
