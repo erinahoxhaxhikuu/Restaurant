@@ -3,12 +3,126 @@
   padding: 0;
   box-sizing: border-box;
 }
+.head {
+  position: relative;
+  width: 100%;
+  background-color: black;
+  z-index: 100;
+}
+
+.head header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 25px;
+  padding-bottom: 25px;
+}
+
+header ul {
+  display: flex;
+  justify-content: space-around;
+}
+
+header ul li {
+  list-style-type: none;
+  margin-left: 15px;
+  margin-right: 15px;
+}
+
+header ul li a {
+  text-decoration: none;
+  color: whitesmoke;
+}
+
+span {
+  color: chocolate;
+  margin-right: 15px;
+}
+
+.text h1 {
+  font-size: 65px;
+  margin: 0;
+}
+
+.text p {
+  margin-bottom: 35px;
+}
+
+a h2:hover {
+  color: chocolate;
+  transition-duration: 1s;
+}
+
+a h1:hover {
+  color: chocolate;
+  transition-duration: 1s;
+}
+
+.location {
+  position: relative;
+  top: 70%;
+  padding: 15px;
+}
+
+.location .row {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: whitesmoke;
+}
+
+.location .row .col i {
+  margin-right: 10px;
+}
+
+.dropDown .row {
+  width: 400px;
+  height: 400px;
+  background: linear-gradient(#e66465, #9198e5);
+}
+
+ul li .dropDown {
+  display: none;
+}
+
+ul li:hover .dropDown {
+  display: block;
+  transition: cubic-bezier(0.445, 0.05, 0.55, 0.95);
+  opacity: 1;
+  padding: 0;
+  margin: 0;
+  position: absolute;
+  text-align: center;
+  color: whitesmoke;
+  border: 1px solid black;
+  padding: 15px;
+  z-index: 200;
+}
+
+.dropDown .row {
+  width: 600px !important;
+  height: 400px;
+  background: linear-gradient(#a18262, black);
+  display: flex;
+  padding: 10px;
+}
+
+.dropDown .row .col {
+  flex-basis: 50%;
+}
+
+.dropDown .row .col img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
 body {
   background-color: #f5f1eb;
 }
 
 .gallery {
-  padding: 170px 40px 40px;
+  padding: 60px 40px 60px;
 }
 .gallery h1 {
   font-family: "Roboto Condensed";
@@ -43,4 +157,178 @@ body {
 .images img:active {
   transform: scale(1.2);
   cursor: pointer;
+}
+footer,
+.footer {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 10px 20px;
+  background-color: black;
+  box-sizing: border-box;
+  text-align: center;
+  margin-top: auto;
+}
+
+.footer .row {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.footer .row .col {
+  flex: 1 1 30%;
+  box-sizing: border-box;
+}
+
+.footer h3,
+.footer i {
+  color: chocolate;
+}
+
+.footer h3 {
+  font-size: 23px;
+}
+
+.footer p {
+  font-size: 21px;
+  color: gray;
+  margin: 21px 0px;
+}
+
+.footer p:hover {
+  color: #fff;
+  transition: 1s;
+}
+
+.footer ul li {
+  list-style-type: none;
+}
+@media (max-width: 1024px) {
+  .head header {
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .head header ul li {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .head header h2 {
+    font-size: 20px;
+  }
+
+  .gallery {
+    padding: 50px 25px;
+  }
+
+  .images {
+    gap: 20px;
+  }
+
+  .images img {
+    width: 280px;
+    height: 210px;
+  }
+
+  .footer .row {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .footer .row .col {
+    width: 250px;
+  }
+}
+@media (max-width: 600px) {
+  .head header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px 10px;
+  }
+
+  .head header ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .head header ul li {
+    margin: 5px;
+  }
+
+  .head header h2 {
+    font-size: 16px;
+  }
+
+  .head header h1 {
+    font-size: 25px;
+  }
+
+  .gallery {
+    padding: 40px 15px;
+  }
+
+  .gallery h1 {
+    font-size: 28px;
+  }
+
+  .gallery p {
+    font-size: 16px;
+  }
+
+  .images {
+    gap: 15px;
+  }
+
+  .images img {
+    width: 300px;
+    height: 220px;
+  }
+
+  .images img:active {
+    transform: scale(1.05);
+  }
+
+  .footer .row {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .footer .row .col {
+    width: 300px;
+  }
+
+  .footer h3 {
+    font-size: 21px;
+  }
+
+  .footer p {
+    font-size: 17px;
+  }
+
+  .dropDown {
+    display: none !important;
+  }
+}
+@media (max-width: 380px) {
+  .gallery {
+    padding: 30px 10px;
+  }
+
+  .images img {
+    width: 260px;
+    height: 200px;
+  }
+
+  .footer .row .col {
+    width: 260px;
+  }
 }
