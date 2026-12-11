@@ -17,6 +17,12 @@
   justify-content: space-around;
   align-items: center;
   padding-top: 25px;
+  padding-bottom: 15px;
+}
+header nav {
+  display: flex;
+  justify-content: space-around;
+  margin-left: -60px;
 }
 
 header ul {
@@ -296,7 +302,7 @@ footer,
   width: 100%;
   max-width: 100%;
   margin: 0;
-  padding: 10px 20px;
+  padding: 40px 20px;
   background-color: black;
   box-sizing: border-box;
   text-align: center;
