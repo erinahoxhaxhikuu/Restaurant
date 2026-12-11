@@ -341,3 +341,263 @@ footer,
 .footer ul li {
   list-style-type: none;
 }
+@media (max-width: 1024px) {
+  .head header {
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .head header ul li {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .head header h2 {
+    font-size: 20px;
+  }
+  .aboutTop {
+    height: 350px;
+    padding: 150px 20px 50px;
+  }
+
+  .aboutTop h1 {
+    font-size: 30px;
+  }
+  .aboutStory {
+    flex-direction: column;
+    gap: 30px;
+    padding: 50px 30px;
+  }
+
+  .aboutStory .text {
+    width: 100%;
+  }
+
+  .aboutStory img {
+    width: 100%;
+    max-width: 650px;
+    margin-top: 0;
+  }
+
+  .aboutStory .text p {
+    font-size: 18px;
+    text-align: left;
+  }
+  .quality {
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 50px 25px;
+  }
+
+  .quality .first,
+  .quality .second,
+  .quality .third {
+    width: 280px;
+  }
+
+  .quality .first h2,
+  .quality .second h2,
+  .quality .third h2 {
+    font-size: 27px;
+  }
+  .mission {
+    flex-direction: column;
+    gap: 30px;
+    padding: 50px 30px;
+  }
+
+  .mission img {
+    width: 100%;
+    max-width: 650px;
+    margin-top: 0;
+  }
+
+  .mission .missionText {
+    width: 100%;
+  }
+
+  .mission .missionText p {
+    text-align: left;
+  }
+  .footer .row {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .footer .row .col {
+    width: 250px;
+  }
+}
+@media (max-width: 600px) {
+  .head header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px 10px;
+  }
+
+  .head header ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .head header ul li {
+    margin: 5px;
+  }
+
+  .head header h2 {
+    font-size: 16px;
+  }
+
+  .head header h1 {
+    font-size: 25px;
+  }
+
+  .dropDown {
+    display: none !important;
+  }
+  .aboutTop {
+    height: 380px;
+    padding: 210px 15px 40px;
+  }
+
+  .aboutTop h1 {
+    font-size: 28px;
+  }
+
+  .aboutTop p {
+    font-size: 16px;
+  }
+  .aboutStory {
+    flex-direction: column;
+    padding: 40px 20px;
+    gap: 25px;
+  }
+
+  .aboutStory .text {
+    width: 100%;
+  }
+
+  .aboutStory .text h2 {
+    font-size: 28px;
+  }
+
+  .aboutStory .text p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: left;
+  }
+
+  .aboutStory img {
+    width: 100%;
+    max-width: 450px;
+    margin-top: 0;
+  }
+
+  .aboutStory .text .readMore {
+    padding: 10px 20px;
+    font-size: 15px;
+  }
+  .quality {
+    flex-direction: column;
+    padding: 40px 20px;
+    gap: 20px;
+  }
+
+  .quality .first,
+  .quality .second,
+  .quality .third {
+    width: 100%;
+    max-width: 400px;
+    padding: 25px 15px;
+  }
+
+  .quality .first h2,
+  .quality .second h2,
+  .quality .third h2 {
+    font-size: 25px;
+  }
+
+  .quality .first p,
+  .quality .second p,
+  .quality .third p {
+    font-size: 16px;
+  }
+
+  .quality i {
+    font-size: 30px;
+  }
+  .mission {
+    flex-direction: column;
+    padding: 40px 20px;
+    gap: 25px;
+  }
+
+  .mission img {
+    width: 100%;
+    max-width: 450px;
+    margin-top: 0;
+  }
+
+  .mission .missionText {
+    width: 100%;
+  }
+
+  .mission .missionText h2 {
+    font-size: 28px;
+  }
+
+  .mission .missionText p {
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: left;
+  }
+  .footer .row {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .footer .row .col {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .footer h3 {
+    font-size: 21px;
+  }
+
+  .footer p {
+    font-size: 17px;
+  }
+}
+@media (max-width: 380px) {
+  .head header h2 {
+    font-size: 14px;
+  }
+
+  .head header h1 {
+    font-size: 23px;
+  }
+
+  .aboutTop {
+    height: 400px;
+    padding: 220px 10px 30px;
+  }
+
+  .aboutStory {
+    padding: 30px 15px;
+  }
+
+  .quality {
+    padding: 30px 15px;
+  }
+
+  .mission {
+    padding: 30px 15px;
+  }
+
+  .footer .row .col {
+    max-width: 260px;
+  }
+}
