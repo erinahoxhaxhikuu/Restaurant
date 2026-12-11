@@ -3,11 +3,124 @@
   padding: 0;
   box-sizing: border-box;
 }
+.head {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: transparent;
+  z-index: 100;
+}
+
+.head header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 25px;
+}
+
+header ul {
+  display: flex;
+  justify-content: space-around;
+}
+
+header ul li {
+  list-style-type: none;
+  margin-left: 15px;
+  margin-right: 15px;
+}
+
+header ul li a {
+  text-decoration: none;
+  color: whitesmoke;
+}
+
+span {
+  color: chocolate;
+  margin-right: 15px;
+}
+
+.text h1 {
+  font-size: 65px;
+  margin: 0;
+}
+
+.text p {
+  margin-bottom: 35px;
+}
+
+a h2:hover {
+  color: chocolate;
+  transition-duration: 1s;
+}
+
+a h1:hover {
+  color: chocolate;
+  transition-duration: 1s;
+}
+
+.location {
+  position: relative;
+  top: 70%;
+  padding: 15px;
+}
+
+.location .row {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: whitesmoke;
+}
+
+.location .row .col i {
+  margin-right: 10px;
+}
+
+.dropDown .row {
+  width: 400px;
+  height: 400px;
+  background: linear-gradient(#e66465, #9198e5);
+}
+
+ul li .dropDown {
+  display: none;
+}
+
+ul li:hover .dropDown {
+  display: block;
+  transition: cubic-bezier(0.445, 0.05, 0.55, 0.95);
+  opacity: 1;
+  padding: 0;
+  margin: 0;
+  position: absolute;
+  text-align: center;
+  color: whitesmoke;
+  border: 1px solid black;
+  padding: 15px;
+  z-index: 200;
+}
+
+.dropDown .row {
+  width: 600px !important;
+  height: 400px;
+  background: linear-gradient(#a18262, black);
+  display: flex;
+  padding: 10px;
+}
+
+.dropDown .row .col {
+  flex-basis: 50%;
+}
+
+.dropDown .row .col img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
 body {
   background-color: rgb(167, 161, 161);
   font-family: "Roboto Condensed";
 }
-
 .aboutTop {
   height: 400px;
   padding: 120px 20px 50px;
@@ -57,6 +170,9 @@ body {
 }
 .aboutStory .text {
   width: 50%;
+  position: static;
+  transform: none;
+  text-align: left;
 }
 .aboutStory .text h2 {
   font-size: 32px;
@@ -75,21 +191,25 @@ body {
   margin-top: 20px;
 }
 .aboutStory .text .readMore {
+  display: inline-block;
   padding: 12px 25px;
   background-color: whitesmoke;
+  color: black;
+  text-decoration: none;
   border: none;
   border-radius: 10px;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
   cursor: pointer;
   font-size: 16px;
-  color: 333;
   font-weight: 600;
   font-family: "Roboto Condensed";
+  transition: 0.3s;
 }
 .aboutStory .text .readMore:hover {
   background-color: chocolate;
   color: whitesmoke;
 }
+
 .quality {
   display: flex;
   justify-content: space-around;
@@ -170,4 +290,54 @@ body {
   font-size: 18px;
   line-height: 1.5;
   text-align: justify;
+}
+footer,
+.footer {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 10px 20px;
+  background-color: black;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.footer .row {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.footer .row .col {
+  flex: 1 1 30%;
+  box-sizing: border-box;
+}
+
+.footer h3,
+.footer i {
+  color: chocolate;
+}
+
+.footer h3 {
+  font-size: 23px;
+}
+
+.footer p {
+  font-size: 21px;
+  color: gray;
+  margin: 21px 0px;
+}
+
+.footer p:hover {
+  color: #fff;
+  transition: 1s;
+}
+
+.footer ul li {
+  list-style-type: none;
 }
