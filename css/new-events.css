@@ -3,6 +3,119 @@
   padding: 0;
   box-sizing: border-box;
 }
+.head {
+  position: relative;
+  width: 100%;
+  background-color: black;
+  z-index: 100;
+}
+
+.head header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 25px;
+  padding-bottom: 25px;
+}
+
+header ul {
+  display: flex;
+  justify-content: space-around;
+}
+
+header ul li {
+  list-style-type: none;
+  margin-left: 15px;
+  margin-right: 15px;
+}
+
+header ul li a {
+  text-decoration: none;
+  color: whitesmoke;
+}
+
+span {
+  color: chocolate;
+  margin-right: 15px;
+}
+
+.text h1 {
+  font-size: 65px;
+  margin: 0;
+}
+
+.text p {
+  margin-bottom: 35px;
+}
+
+a h2:hover {
+  color: chocolate;
+  transition-duration: 1s;
+}
+
+a h1:hover {
+  color: chocolate;
+  transition-duration: 1s;
+}
+
+.location {
+  position: relative;
+  top: 70%;
+  padding: 15px;
+}
+
+.location .row {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: whitesmoke;
+}
+
+.location .row .col i {
+  margin-right: 10px;
+}
+
+.dropDown .row {
+  width: 400px;
+  height: 400px;
+  background: linear-gradient(#e66465, #9198e5);
+}
+
+ul li .dropDown {
+  display: none;
+}
+
+ul li:hover .dropDown {
+  display: block;
+  transition: cubic-bezier(0.445, 0.05, 0.55, 0.95);
+  opacity: 1;
+  padding: 0;
+  margin: 0;
+  position: absolute;
+  text-align: center;
+  color: whitesmoke;
+  border: 1px solid black;
+  padding: 15px;
+  z-index: 200;
+}
+
+.dropDown .row {
+  width: 600px !important;
+  height: 400px;
+  background: linear-gradient(#a18262, black);
+  display: flex;
+  padding: 10px;
+}
+
+.dropDown .row .col {
+  flex-basis: 50%;
+}
+
+.dropDown .row .col img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
 body {
   background-color: #f5f1eb;
   color: #34271f;
@@ -186,4 +299,324 @@ body {
   color: #66584d;
   font-size: 16px;
   line-height: 1.6;
+}
+footer,
+.footer {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 10px 20px;
+  background-color: black;
+  box-sizing: border-box;
+  text-align: center;
+  margin-top: auto;
+}
+
+.footer .row {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.footer .row .col {
+  flex: 1 1 30%;
+  box-sizing: border-box;
+}
+
+.footer h3,
+.footer i {
+  color: chocolate;
+}
+
+.footer h3 {
+  font-size: 23px;
+}
+
+.footer p {
+  font-size: 21px;
+  color: gray;
+  margin: 21px 0px;
+}
+
+.footer p:hover {
+  color: #fff;
+  transition: 1s;
+}
+
+.footer ul li {
+  list-style-type: none;
+}
+@media (max-width: 1024px) {
+  .head header {
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .head header ul li {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .head header h2 {
+    font-size: 20px;
+  }
+  .events {
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 70px 30px;
+  }
+
+  .eventsText {
+    width: 550px;
+  }
+
+  .events img {
+    width: 480px;
+    height: 320px;
+  }
+  .upcoming {
+    padding: 60px 25px;
+  }
+
+  .cards {
+    gap: 20px;
+  }
+
+  .first,
+  .second,
+  .third {
+    width: 280px;
+  }
+
+  .cards img {
+    width: 278px;
+    height: 190px;
+  }
+  .expansion {
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 60px 30px;
+  }
+
+  .expansionImg,
+  .germany {
+    width: 500px;
+  }
+
+  .expansionImg img {
+    width: 500px;
+    height: 350px;
+  }
+  .latestNews {
+    padding: 60px 25px;
+  }
+
+  .latest {
+    width: 320px;
+  }
+  .footer .row {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .footer .row .col {
+    width: 250px;
+  }
+}
+@media (max-width: 600px) {
+  .head header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px 10px;
+  }
+
+  .head header ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .head header ul li {
+    margin: 5px;
+  }
+
+  .head header h2 {
+    font-size: 16px;
+  }
+
+  .head header h1 {
+    font-size: 25px;
+  }
+
+  .dropDown {
+    display: none !important;
+  }
+  .events {
+    flex-direction: column;
+    gap: 30px;
+    padding: 50px 20px;
+  }
+
+  .eventsText {
+    width: auto;
+  }
+
+  .eventsText h3 {
+    font-size: 18px;
+  }
+
+  .eventsText h1 {
+    font-size: 28px;
+  }
+
+  .eventsText p {
+    font-size: 16px;
+    text-align: left;
+  }
+
+  .events img {
+    width: 300px;
+    height: 240px;
+  }
+  .upcoming {
+    padding: 50px 15px;
+  }
+
+  .upcoming h2 {
+    font-size: 28px;
+  }
+
+  .upcoming > p {
+    font-size: 16px;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .first,
+  .second,
+  .third {
+    width: 300px;
+  }
+
+  .cards img {
+    width: 298px;
+    height: 200px;
+  }
+  .expansion {
+    flex-direction: column;
+    gap: 30px;
+    padding: 50px 20px;
+  }
+
+  .expansionImg,
+  .germany {
+    width: 300px;
+  }
+
+  .expansionImg img {
+    width: 300px;
+    height: 250px;
+  }
+
+  .germany h3 {
+    font-size: 22px;
+  }
+
+  .germany p {
+    font-size: 16px;
+    text-align: left;
+  }
+
+  /* LATEST NEWS */
+
+  .latestNews {
+    padding: 50px 15px;
+  }
+
+  .latestNews h2 {
+    font-size: 28px;
+  }
+
+  .latestNews > p {
+    font-size: 16px;
+  }
+
+  .latestNewsCard {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .latest {
+    width: 300px;
+    padding: 25px;
+  }
+  .footer .row {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .footer .row .col {
+    width: 300px;
+  }
+
+  .footer h3 {
+    font-size: 21px;
+  }
+
+  .footer p {
+    font-size: 17px;
+  }
+}
+@media (max-width: 380px) {
+  .head header h2 {
+    font-size: 14px;
+  }
+
+  .events {
+    padding: 40px 15px;
+  }
+
+  .events img {
+    width: 260px;
+    height: 200px;
+  }
+
+  .first,
+  .second,
+  .third {
+    width: 260px;
+  }
+
+  .cards img {
+    width: 258px;
+    height: 180px;
+  }
+
+  .expansionImg,
+  .germany {
+    width: 260px;
+  }
+
+  .expansionImg img {
+    width: 260px;
+    height: 210px;
+  }
+
+  .latest {
+    width: 260px;
+  }
+
+  .footer .row .col {
+    width: 260px;
+  }
 }
