@@ -5,8 +5,82 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>LoginPage</title>
     <link rel="stylesheet" href="../css/login.css" />
+    <script src="../javascript/log-in.js" defer></script>
   </head>
   <body>
+    <section class="head">
+      <header>
+        <nav>
+          <ul>
+            <li>
+              <a href="../html/about.html">
+                <h2>About Us</h2>
+              </a>
+            </li>
+            <li>
+              <a href="../html/menu.html">
+                <h2>Menu</h2>
+              </a>
+            </li>
+            <li>
+              <a href="../html/reservation.html">
+                <h2>Reservation</h2>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <ul>
+          <li>
+            <a href="../html/home-page.html">
+              <h1>Touché</h1>
+            </a>
+            <aside class="dropDown">
+              <section class="row">
+                <article class="col">
+                  <img src="../image/caffe.jpg" alt="image" />
+                </article>
+                <article class="col">
+                  <h1>The best cafe in town</h1>
+                  <p>
+                    Start your morning with freshly brewed specialty coffee,
+                    warm pastries, and attentive service in a calm and welcoming
+                    space.
+                  </p>
+                  <p>
+                    From hearty all-day breakfasts to comforting afternoon
+                    plates, every dish is prepared to order using quality
+                    ingredients.
+                  </p>
+                  <p>
+                    Stop by for a quick espresso break or gather with friends
+                    over a relaxed meal any day of the week.
+                  </p>
+                </article>
+              </section>
+            </aside>
+          </li>
+        </ul>
+        <nav>
+          <ul>
+            <li>
+              <a href="../html/register.html">
+                <h2>Register</h2>
+              </a>
+            </li>
+            <li>
+              <a href="../html/gallery.html">
+                <h2>Gallery</h2>
+              </a>
+            </li>
+            <li>
+              <a href="../html/login.html">
+                <h2>Login</h2>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </header>
+    </section>
     <main class="login">
       <form action="">
         <h1>Welcome Back</h1>
@@ -30,6 +104,7 @@
             placeholder="Password"
             required
           />
+          <button type="button" id="showPassword">Show Password</button>
         </div>
         <div class="remember">
           <label><input type="checkbox" />Remember me</label>
@@ -40,5 +115,53 @@
         </div>
       </form>
     </main>
+    <footer class="footer">
+      <section class="row">
+        <article class="col">
+          <h3>About us</h3>
+          <p>
+            Touché brings together warm hospitality, freshly sourced
+            ingredients, and timeless comfort dishes in a welcoming setting for
+            every occasion.
+          </p>
+        </article>
+        <article class="col">
+          <h3>Contact Info</h3>
+          <nav>
+            <ul>
+              <li>
+                <p>
+                  <span>
+                    <i class="fa-solid fa-location-dot"></i>
+                  </span>
+                  Prishtina, Kosovo
+                </p>
+              </li>
+              <li>
+                <p>
+                  <span>
+                    <i class="fa-solid fa-phone"></i>
+                  </span>
+                  +383-45-498-382
+                </p>
+              </li>
+              <li>
+                <p>
+                  <span>
+                    <i class="fa-solid fa-envelope"></i>
+                  </span>
+                  touche@gmail.com
+                </p>
+              </li>
+            </ul>
+          </nav>
+        </article>
+        <article class="col">
+          <h3>Opening Hours</h3>
+          <p>Monday-Friday</p>
+          <p>8Pm-8Am</p>
+        </article>
+      </section>
+    </footer>
   </body>
 </html>

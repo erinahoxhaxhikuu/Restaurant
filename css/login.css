@@ -3,9 +3,123 @@
   padding: 0;
   box-sizing: border-box;
 }
+.head {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: transparent;
+  z-index: 100;
+}
+
+.head header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 25px;
+}
+
+header ul {
+  display: flex;
+  justify-content: space-around;
+}
+
+header ul li {
+  list-style-type: none;
+  margin-left: 15px;
+  margin-right: 15px;
+}
+
+header ul li a {
+  text-decoration: none;
+  color: whitesmoke;
+}
+
+span {
+  color: chocolate;
+  margin-right: 15px;
+}
+
+.text h1 {
+  font-size: 65px;
+  margin: 0;
+}
+
+.text p {
+  margin-bottom: 35px;
+}
+
+a h2:hover {
+  color: chocolate;
+  transition-duration: 1s;
+}
+
+a h1:hover {
+  color: chocolate;
+  transition-duration: 1s;
+}
+
+.location {
+  position: relative;
+  top: 70%;
+  padding: 15px;
+}
+
+.location .row {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  color: whitesmoke;
+}
+
+.location .row .col i {
+  margin-right: 10px;
+}
+
+.dropDown .row {
+  width: 400px;
+  height: 400px;
+  background: linear-gradient(#e66465, #9198e5);
+}
+
+ul li .dropDown {
+  display: none;
+}
+
+ul li:hover .dropDown {
+  display: block;
+  transition: cubic-bezier(0.445, 0.05, 0.55, 0.95);
+  opacity: 1;
+  padding: 0;
+  margin: 0;
+  position: absolute;
+  text-align: center;
+  color: whitesmoke;
+  border: 1px solid black;
+  padding: 15px;
+  z-index: 200;
+}
+
+.dropDown .row {
+  width: 600px !important;
+  height: 400px;
+  background: linear-gradient(#a18262, black);
+  display: flex;
+  padding: 10px;
+}
+
+.dropDown .row .col {
+  flex-basis: 50%;
+}
+
+.dropDown .row .col img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
 body {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
   align-items: center;
   background:
     linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
@@ -13,7 +127,6 @@ body {
   background-size: cover;
   background-position: center;
   min-height: 100vh;
-  padding: 100px 20px 30px;
 }
 .login {
   width: 420px;
@@ -22,6 +135,8 @@ body {
   border-radius: 10px;
   padding: 30px 40px;
   border: 2px solid chocolate;
+  margin-top: 160px;
+  margin-bottom: 80px;
 }
 .login h1 {
   font-family: "Roboto Condensed";
@@ -62,6 +177,18 @@ body {
 .input input:focus {
   background-color: rgba(255, 255, 255, 0.1);
   border-color: chocolate;
+}
+#showPassword {
+  background: transparent;
+  border: none;
+  color: whitesmoke;
+  font-size: 14px;
+  font-family: "Roboto Condensed";
+  cursor: pointer;
+  margin-top: 10px;
+}
+#showPassword:hover {
+  color: chocolate;
 }
 .remember {
   margin-bottom: 20px;
@@ -112,4 +239,162 @@ body {
 .register p a:hover {
   color: chocolate;
   text-decoration: underline;
+}
+footer,
+.footer {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 10px 20px;
+  background-color: black;
+  box-sizing: border-box;
+  text-align: center;
+  margin-top: auto;
+}
+
+.footer .row {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.footer .row .col {
+  flex: 1 1 30%;
+  box-sizing: border-box;
+}
+
+.footer h3,
+.footer i {
+  color: chocolate;
+}
+
+.footer h3 {
+  font-size: 23px;
+}
+
+.footer p {
+  font-size: 21px;
+  color: gray;
+  margin: 21px 0px;
+}
+
+.footer p:hover {
+  color: #fff;
+  transition: 1s;
+}
+
+.footer ul li {
+  list-style-type: none;
+}
+@media (max-width: 1024px) {
+  .head header {
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .head header ul li {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .head header h2 {
+    font-size: 20px;
+  }
+
+  .login {
+    width: 400px;
+    margin-top: 200px;
+    margin-bottom: 60px;
+  }
+
+  .footer .row {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .footer .row .col {
+    width: 250px;
+  }
+}
+@media (max-width: 600px) {
+  .head header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px 10px;
+  }
+
+  .head header ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .head header ul li {
+    margin: 5px;
+  }
+
+  .head header h2 {
+    font-size: 16px;
+  }
+
+  .head header h1 {
+    font-size: 25px;
+  }
+
+  .login {
+    width: 340px;
+    margin-top: 250px;
+    margin-bottom: 40px;
+    padding: 25px 20px;
+  }
+
+  .login h1 {
+    font-size: 28px;
+  }
+
+  .login p {
+    font-size: 16px;
+  }
+
+  .input input {
+    height: 45px;
+    font-size: 15px;
+  }
+
+  .footer .row {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .footer .row .col {
+    width: 300px;
+  }
+
+  .footer h3 {
+    font-size: 21px;
+  }
+
+  .footer p {
+    font-size: 17px;
+  }
+
+  .dropDown {
+    display: none !important;
+  }
+}
+@media (max-width: 380px) {
+  .login {
+    width: 300px;
+    padding: 20px 15px;
+  }
+
+  .footer .row .col {
+    width: 260px;
+  }
 }
