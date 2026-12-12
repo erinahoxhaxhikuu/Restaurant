@@ -37,7 +37,17 @@ a {
 }
 
 p {
-  font-family: RobotoCondensed-Light !important;
+    font-family: RobotoCondensed-Light !important;
+}
+
+.head {
+    position: relative;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-image: url("../image/caffe.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 96vh;
+    background-blend-mode: darken;
 }
 
 .head header {
