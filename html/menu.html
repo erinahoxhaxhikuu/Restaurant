@@ -9,6 +9,8 @@
     <link rel="stylesheet" href="../css/menu.css" />
     <script src="https://kit.fontawesome.com/3c63bc7a17.js" crossorigin="anonymous"></script>
     <title>Our Menu</title>
+
+    <script src="../javascript/menu.js" defer></script>
 </head>
 
 <body>
@@ -68,8 +70,36 @@
                 </p>
             </header>
 
-            <section class="row">
-                <article class="col">
+            <div class="menu-controls">
+                <div class="control">
+                    <label for="menu-filter">Category</label>
+                    <select id="menu-filter">
+                        <option value="all">All dishes</option>
+                        <option value="main">Main dishes</option>
+                        <option value="breakfast">Breakfast</option>
+                        <option value="dessert">Desserts</option>
+                    </select>
+                </div>
+                <div class="control">
+                    <label for="menu-sort">Sort by</label>
+                    <select id="menu-sort">
+                        <option value="original">Original order</option>
+                        <option value="price-asc">Price: Low to High</option>
+                        <option value="price-desc">Price: High to Low</option>
+                        <option value="name">Name: A-Z</option>
+                    </select>
+                </div>
+                <div class="control">
+                    <label for="menu-size">Items per page</label>
+                    <select id="menu-size">
+                        <option value="2">2</option>
+                        <option value="4" selected>4</option>
+                        <option value="6">6</option>
+                    </select>
+                </div>
+            </div>
+            <section class="row" id="menu-list">
+                <article class="col" data-category="main">
                     <img src="../image/brg.jpg" alt="Classic Gourmet Cheeseburger" />
                     <section class="txt">
                         <header class="item-header">
@@ -82,7 +112,7 @@
                         </p>
                     </section>
                 </article>
-                <article class="col">
+                <article class="col" data-category="breakfast">
                     <img src="../image/crs.jpg" alt="Artisanal Butter Croissant" />
                     <section class="txt">
                         <header class="item-header">
@@ -95,10 +125,7 @@
                         </p>
                     </section>
                 </article>
-            </section>
-
-            <section class="row">
-                <article class="col">
+                <article class="col" data-category="main">
                     <img src="../image/sal.jpg" alt="Chef’s Tasting Platter" />
                     <section class="txt">
                         <header class="item-header">
@@ -111,7 +138,7 @@
                         </p>
                     </section>
                 </article>
-                <article class="col">
+                <article class="col" data-category="dessert">
                     <img src="../image/dont.jpg" alt="Strawberry Glazed Donut" />
                     <section class="txt">
                         <header class="item-header">
@@ -124,10 +151,7 @@
                         </p>
                     </section>
                 </article>
-            </section>
-
-            <section class="row">
-                <article class="col">
+                <article class="col" data-category="breakfast">
                     <img src="../image/egg.jpg" alt="All-Day Classic Breakfast" />
                     <section class="txt">
                         <header class="item-header">
@@ -140,7 +164,7 @@
                         </p>
                     </section>
                 </article>
-                <article class="col">
+                <article class="col" data-category="dessert">
                     <img src="../image/waf.jpg" alt="Golden Sweet Cheese Pancakes" />
                     <section class="txt">
                         <header class="item-header">
@@ -153,7 +177,144 @@
                         </p>
                     </section>
                 </article>
+
+                <article class="col" data-category="main">
+                    <img src="../image/grilled-chicken.jpg" alt="Herb Grilled Chicken" />
+                    <section class="txt">
+                        <header class="item-header">
+                            <h3>Herb Grilled Chicken</h3>
+                            <span class="money">$18</span>
+                        </header>
+                        <p>Juicy herb-marinated chicken breast served with roasted seasonal vegetables.</p>
+                    </section>
+                </article>
+
+                <article class="col" data-category="main">
+                    <img src="../image/mushroom-pasta.jpg" alt="Creamy Mushroom Tagliatelle" />
+                    <section class="txt">
+                        <header class="item-header">
+                            <h3>Creamy Mushroom Tagliatelle</h3>
+                            <span class="money">$14</span>
+                        </header>
+                        <p>Fresh tagliatelle tossed in a creamy mushroom sauce with herbs and parmesan.</p>
+                    </section>
+                </article>
+
+                <article class="col" data-category="main">
+                    <img src="../image/margherita-flatbread.jpg" alt="Margherita Flatbread" />
+                    <section class="txt">
+                        <header class="item-header">
+                            <h3>Margherita Flatbread</h3>
+                            <span class="money">$12</span>
+                        </header>
+                        <p>Crisp flatbread topped with tomato sauce, fresh mozzarella and aromatic basil.</p>
+                    </section>
+                </article>
+
+                <article class="col" data-category="main">
+                    <img src="../image/grilled-salmon.jpg" alt="Grilled Salmon" />
+                    <section class="txt">
+                        <header class="item-header">
+                            <h3>Grilled Salmon</h3>
+                            <span class="money">$25</span>
+                        </header>
+                        <p>Tender grilled salmon fillet served with asparagus and a light citrus dressing.</p>
+                    </section>
+                </article>
+
+                <article class="col" data-category="breakfast">
+                    <img src="../image/avocado-toast.jpg" alt="Avocado &amp; Egg Toast" />
+                    <section class="txt">
+                        <header class="item-header">
+                            <h3>Avocado &amp; Egg Toast</h3>
+                            <span class="money">$11</span>
+                        </header>
+                        <p>Toasted sourdough topped with creamy avocado, a poached egg and fresh seasoning.</p>
+                    </section>
+                </article>
+
+                <article class="col" data-category="breakfast">
+                    <img src="../image/granola-bowl.jpg" alt="Berry Granola Bowl" />
+                    <section class="txt">
+                        <header class="item-header">
+                            <h3>Berry Granola Bowl</h3>
+                            <span class="money">$9</span>
+                        </header>
+                        <p>Greek yogurt with crunchy granola, strawberries, blueberries and a touch of honey.</p>
+                    </section>
+                </article>
+
+                <article class="col" data-category="breakfast">
+                    <img src="../image/french-toast.jpg" alt="Maple French Toast" />
+                    <section class="txt">
+                        <header class="item-header">
+                            <h3>Maple French Toast</h3>
+                            <span class="money">$12</span>
+                        </header>
+                        <p>Golden French toast served with fresh berries and warm maple syrup.</p>
+                    </section>
+                </article>
+
+                <article class="col" data-category="breakfast">
+                    <img src="../image/breakfast-bagel.jpg" alt="Breakfast Bagel" />
+                    <section class="txt">
+                        <header class="item-header">
+                            <h3>Breakfast Bagel</h3>
+                            <span class="money">$10</span>
+                        </header>
+                        <p>A toasted bagel filled with scrambled eggs, cheddar and fresh greens.</p>
+                    </section>
+                </article>
+
+                <article class="col" data-category="dessert">
+                    <img src="../image/chocolate-brownie.jpg" alt="Chocolate Brownie" />
+                    <section class="txt">
+                        <header class="item-header">
+                            <h3>Chocolate Brownie</h3>
+                            <span class="money">$8</span>
+                        </header>
+                        <p>Rich chocolate brownie served warm with a scoop of vanilla ice cream.</p>
+                    </section>
+                </article>
+
+                <article class="col" data-category="dessert">
+                    <img src="../image/tiramisu.jpg" alt="Classic Tiramisu" />
+                    <section class="txt">
+                        <header class="item-header">
+                            <h3>Classic Tiramisu</h3>
+                            <span class="money">$9</span>
+                        </header>
+                        <p>Delicate espresso-soaked layers with creamy mascarpone and cocoa.</p>
+                    </section>
+                </article>
+
+                <article class="col" data-category="dessert">
+                    <img src="../image/cheesecake.jpg" alt="New York Cheesecake" />
+                    <section class="txt">
+                        <header class="item-header">
+                            <h3>New York Cheesecake</h3>
+                            <span class="money">$10</span>
+                        </header>
+                        <p>Velvety baked cheesecake topped with a sweet strawberry sauce.</p>
+                    </section>
+                </article>
+
+                <article class="col" data-category="dessert">
+                    <img src="../image/creme-brulee.jpg" alt="Vanilla Crème Brûlée" />
+                    <section class="txt">
+                        <header class="item-header">
+                            <h3>Vanilla Crème Brûlée</h3>
+                            <span class="money">$11</span>
+                        </header>
+                        <p>Silky vanilla custard finished with a thin, caramelized sugar crust.</p>
+                    </section>
+                </article>
             </section>
+            <div class="menu-pagination">
+                <button type="button" id="menu-prev">&#10094; Previous</button>
+                <p id="menu-status" aria-live="polite"></p>
+                <button type="button" id="menu-next">Next &#10095;</button>
+            </div>
         </section>
 
         <aside class="divider"></aside>
@@ -211,7 +372,7 @@
                     </p>
                 </header>
 
-                <form onsubmit="alert('Your reservation was completed successfully!'); return false;">
+                <form method="post" onsubmit="alert('Reservation form submitted (demo only).'); return false;">
                     <section class="row">
                         <aside class="col">
                             <input type="text" id="name" name="name" placeholder="Full Name" autocomplete="name"
@@ -229,7 +390,7 @@
                     </section>
                     <section class="row">
                         <aside class="col">
-                            <input type="number" id="phonenumber" name="phonenumber" placeholder="Phone Number"
+                            <input type="tel" id="phonenumber" name="phonenumber" placeholder="Phone Number"
                                 autocomplete="tel" required />
                         </aside>
                         <aside class="col">
